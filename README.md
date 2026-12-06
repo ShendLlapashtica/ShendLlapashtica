@@ -39,8 +39,8 @@ Available for backend, data and platform work, full-time or contract.
   <tr><td width="22%"><b>Languages</b></td><td>TypeScript, JavaScript, Python, SQL</td></tr>
   <tr><td><b>Backend and APIs</b></td><td>Node.js, Express, Hono, REST, OpenAPI 3.1, Zod, API keys, plans and rate limiting, MCP servers</td></tr>
   <tr><td><b>Data</b></td><td>PostgreSQL, Supabase, Row Level Security, SQL migrations, Redis, Cloudflare D1 (SQLite), ETL and normalisation</td></tr>
-  <tr><td><b>Cloud and edge</b></td><td>Cloudflare Workers, R2, CDN and edge caching, Vercel, Docker, GitHub Actions</td></tr>
-  <tr><td><b>Frontend and mobile</b></td><td>React, TanStack Start, Router and Query, Vite, Tailwind CSS, Capacitor (Android), Chrome extensions</td></tr>
+  <tr><td><b>Cloud and edge</b></td><td>AWS, Cloudflare Workers, R2, CDN and edge caching, Vercel, Docker, Kubernetes, GitHub Actions</td></tr>
+  <tr><td><b>Frontend and mobile</b></td><td>React, Next.js, TanStack Start, Router and Query, Vite, Tailwind CSS, Capacitor (Android), Chrome extensions</td></tr>
   <tr><td><b>Testing and AI</b></td><td>Vitest, Playwright, Testing Library, Claude API, Claude Code plugins</td></tr>
 </table>
 

@@ -6,14 +6,16 @@
   <a href="https://encar-api.com"><img src="https://img.shields.io/badge/Live%20product-encar--api.com-f1f5f9?style=for-the-badge&labelColor=0b1220" alt="Live product: encar-api.com"></a>
 </p>
 
+<div align="center">
 <table>
   <tr>
-    <td align="center" width="25%"><h2>3</h2>live products,<br>built and run end to end</td>
-    <td align="center" width="25%"><h2>20</h2>national car markets<br>behind one search</td>
-    <td align="center" width="25%"><h2>100k+</h2>live listings<br>served as clean JSON</td>
-    <td align="center" width="25%"><h2>~0</h2>cost per request,<br>by design</td>
+    <td align="center" width="25%"><h3>3</h3>live products,<br>built and run end to end</td>
+    <td align="center" width="25%"><h3>20</h3>national car markets<br>behind one search</td>
+    <td align="center" width="25%"><h3>100k+</h3>live listings<br>served as clean JSON</td>
+    <td align="center" width="25%"><h3>~0</h3>cost per request,<br>by design</td>
   </tr>
 </table>
+</div>
 
 **Open to full-time and contract work:** backend, data, platform and integrations engineering.
 
@@ -41,11 +43,11 @@ Guardrails that keep secrets out of commits, bundles and agent output.<br>
 
 ## Live right now
 
-| | |
-|---|---|
-| **[Encar API](https://encar-api.com)** | The Korean used-car market as a paid REST API. The source has no public API, names cars in Korean, prices them in units of 10,000 KRW and lists nearly three in ten cars twice. Dealers and importers across Europe license the clean version instead of building the pipeline. [Docs](https://encar-api.com/docs) |
-| **[auto-vg.com](https://auto-vg.com)** | One search across 20 national used-car markets, from Canada and Switzerland to Poland, Morocco and China. Every source is verified live before it ships, and a query a market cannot answer exactly is refused rather than answered wrong. |
-| **[apiforcar.com](https://www.apiforcar.com)** | The same 20 markets as an API, documented in 12 languages, with [TypeScript and Python clients](https://github.com/ShendLlapashtica/apiforcar-client). |
+<table>
+  <tr><td width="22%"><a href="https://encar-api.com"><b>Encar API</b></a></td><td>The Korean used-car market as a paid REST API. The source has no public API, names cars in Korean, prices them in units of 10,000 KRW and lists nearly three in ten cars twice. Dealers and importers across Europe license the clean version instead of building the pipeline. <a href="https://encar-api.com/docs">Docs</a></td></tr>
+  <tr><td width="22%"><a href="https://auto-vg.com"><b>auto-vg.com</b></a></td><td>One search across 20 national used-car markets, from Canada and Switzerland to Poland, Morocco and China. Every source is verified live before it ships, and a query a market cannot answer exactly is refused rather than answered wrong.</td></tr>
+  <tr><td width="22%"><a href="https://www.apiforcar.com"><b>apiforcar.com</b></a></td><td>The same 20 markets as an API, documented in 12 languages, with <a href="https://github.com/ShendLlapashtica/apiforcar-client">TypeScript and Python clients</a>.</td></tr>
+</table>
 
 ## Stack
 
@@ -99,12 +101,12 @@ Guardrails that keep secrets out of commits, bundles and agent output.<br>
 
 ## Open source, each one born from a production bug
 
-| | |
-|---|---|
-| **[leak-guard](https://github.com/ShendLlapashtica/leak-guard)** | Stops a coding agent writing an API key into a file git would commit. Still lets it into `.env`, where it belongs. 44 tests, zero dependencies. |
-| **[bundle-leak-check](https://github.com/ShendLlapashtica/bundle-leak-check)** | Fails the build when your bundle ships a key, an internal hostname, or a global you believed was tree-shaken away. 17 tests, zero dependencies. |
-| **[polite-fetch](https://github.com/ShendLlapashtica/polite-fetch)** | Stops your visitors getting IP-banned by a third-party API, including when the block arrives as a redirect instead of a 403. 12 tests, zero dependencies. |
-| **[zero-cost inventory widget](https://github.com/ShendLlapashtica/cbs-zero-cost-inventory-widget)** | A live six-figure catalogue served with no server, no database and no per-view cost. |
+<table>
+  <tr><td width="22%"><a href="https://github.com/ShendLlapashtica/leak-guard"><b>leak-guard</b></a></td><td>Stops a coding agent writing an API key into a file git would commit. Still lets it into <code>.env</code>, where it belongs. 44 tests, zero dependencies.</td></tr>
+  <tr><td width="22%"><a href="https://github.com/ShendLlapashtica/bundle-leak-check"><b>bundle-leak-check</b></a></td><td>Fails the build when your bundle ships a key, an internal hostname, or a global you believed was tree-shaken away. 17 tests, zero dependencies.</td></tr>
+  <tr><td width="22%"><a href="https://github.com/ShendLlapashtica/polite-fetch"><b>polite-fetch</b></a></td><td>Stops your visitors getting IP-banned by a third-party API, including when the block arrives as a redirect instead of a 403. 12 tests, zero dependencies.</td></tr>
+  <tr><td width="22%"><a href="https://github.com/ShendLlapashtica/cbs-zero-cost-inventory-widget"><b>zero-cost inventory widget</b></a></td><td>A live six-figure catalogue served with no server, no database and no per-view cost.</td></tr>
+</table>
 
 ## I publish the bug, not the claim
 

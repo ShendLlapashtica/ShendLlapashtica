@@ -1,95 +1,123 @@
-# Shend Llapashtica
+<a href="https://shend.dev"><img src="./assets/hero.svg" width="100%" alt="Shend Llapashtica, backend and data engineer. Your market has no API. I build the one people pay for."></a>
 
-**Backend and data engineer. I turn markets that publish no API into data products people pay for.**
+<p align="center">
+  <a href="mailto:info@shend.dev"><img src="https://img.shields.io/badge/Hire%20me-info@shend.dev-34d399?style=for-the-badge&labelColor=0b1220" alt="Hire me: info@shend.dev"></a>
+  <a href="https://shend.dev"><img src="https://img.shields.io/badge/Case%20studies-shend.dev-38bdf8?style=for-the-badge&labelColor=0b1220" alt="Case studies at shend.dev"></a>
+  <a href="https://encar-api.com"><img src="https://img.shields.io/badge/Live%20product-encar--api.com-f1f5f9?style=for-the-badge&labelColor=0b1220" alt="Live product: encar-api.com"></a>
+</p>
 
-[![Open to](https://img.shields.io/badge/Open%20to-full--time%20and%20contract%20roles-1f883d?style=for-the-badge)](mailto:info@shend.dev)
-[![Email](https://img.shields.io/badge/Email-info@shend.dev-2453e6?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:info@shend.dev)
-[![Site](https://img.shields.io/badge/Site-shend.dev-111827?style=for-the-badge)](https://shend.dev)
-[![Live](https://img.shields.io/badge/Live-encar--api.com-0f766e?style=for-the-badge)](https://encar-api.com)
+<table>
+  <tr>
+    <td align="center" width="25%"><h2>3</h2>live products,<br>built and run end to end</td>
+    <td align="center" width="25%"><h2>20</h2>national car markets<br>behind one search</td>
+    <td align="center" width="25%"><h2>100k+</h2>live listings<br>served as clean JSON</td>
+    <td align="center" width="25%"><h2>~0</h2>cost per request,<br>by design</td>
+  </tr>
+</table>
 
-I design, build and run the whole thing: the ingestion, the normalisation, the
-API, the keys and billing, and the infrastructure underneath, built so that it
-costs close to nothing per request. Three of those products are live today, and
-one of them is licensed by car dealers and importers across Europe.
+**Open to full-time and contract work:** backend, data, platform and integrations engineering.
 
-[shend.dev](https://shend.dev) · [encar-api.com](https://encar-api.com) · [auto-vg.com](https://auto-vg.com) · [apiforcar.com](https://www.apiforcar.com) · **[info@shend.dev](mailto:info@shend.dev)**
+## Pick your problem
 
-### Hiring? The short version
+**Your market has no API.**<br>
+You get one. Ingestion, normalisation, de-duplication, keys, plans, billing and docs, delivered live and running, not as a prototype.<br>
+→ I did it for Korea's largest car marketplace: [encar-api.com](https://encar-api.com)
 
-| | |
-|---|---|
-| **Roles** | Backend engineer, data engineer, platform or integrations engineer. Full-time or contract. |
-| **What I have shipped** | Three live products, built and run end to end: [encar-api.com](https://encar-api.com) (a paid API with keys, plans and billing), [auto-vg.com](https://auto-vg.com) (one search over 20 national car markets) and [apiforcar.com](https://www.apiforcar.com) (the same data as an API, documented in 12 languages). |
-| **What I am good at** | REST API design, data ingestion and normalisation, de-duplication, caching at the edge, rate limiting and resilience, cost control, and testing what actually breaks. |
-| **Stack** | TypeScript and JavaScript on Node.js, React, Cloudflare Workers and R2, Vercel, Redis, Python for client libraries. |
-| **Proof** | The four open-source tools below, each with its tests and the production bug it came from. |
-| **Contact** | **[info@shend.dev](mailto:info@shend.dev)** |
+**Your bill grows with every request.**<br>
+I make it stop. Edge caches with honest keys, egress moved off your servers, round trips deleted, and proof that it still holds under real traffic.<br>
+→ How it works, with the numbers: [zero-cost-browser-side-api](https://github.com/ShendLlapashtica/zero-cost-browser-side-api)
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-b8a100?style=flat-square&logo=javascript&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-3c873a?style=flat-square&logo=nodedotjs&logoColor=white) ![React](https://img.shields.io/badge/React-087ea4?style=flat-square&logo=react&logoColor=white) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-f38020?style=flat-square&logo=cloudflare&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-d82c20?style=flat-square&logo=redis&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white) ![REST API](https://img.shields.io/badge/REST%20API-475569?style=flat-square&logo=openapiinitiative&logoColor=white)
+**Your integration dies whenever the upstream changes its mind.**<br>
+Pacing, circuit breaking and block detection for services that never announce a block with a status code.<br>
+→ The library that came out of it: [polite-fetch](https://github.com/ShendLlapashtica/polite-fetch)
 
----
+**Your data is a mess nobody can query.**<br>
+Names in three languages, typos in the index itself, units that differ by a factor of ten thousand. One schema out the other side.<br>
+→ 20 countries, one row shape: [auto-vg.com](https://auto-vg.com) · [apiforcar.com](https://www.apiforcar.com)
 
-### What I run
+**Your coding agent is about to commit an API key.**<br>
+Guardrails that keep secrets out of commits, bundles and agent output.<br>
+→ [leak-guard](https://github.com/ShendLlapashtica/leak-guard) · [bundle-leak-check](https://github.com/ShendLlapashtica/bundle-leak-check)
 
-**[Encar API](https://encar-api.com)**: the Korean used-car market as clean JSON.
-Korea's largest car marketplace has no public API, names its cars in Korean with
-no English on the generation record, files prices in units of 10,000 KRW and
-writes model years as `YYYYMM`. Encar API turns that into data a European
-importer can filter, price and buy from. Nearly three in ten listings in that
-market are the same car advertised twice. The duplicate carries its own ad id
-but the original's photos, so the image path names the other advertisement, and
-that is how they are caught. Licensed by dealers and importers to source cars
-from Korea without building the pipeline themselves.
-[Documentation](https://encar-api.com/docs)
-
-**[auto-vg.com](https://auto-vg.com)**: one search across **20 national
-used-car markets**, from Canada and Switzerland to Poland, Ukraine, Morocco and
-China. Every market has its own language, currency, units and traps (Chinese
-prices in 万, Swedish mileage in *mil*, filters that silently return the whole
-catalogue). Every source is verified live before it ships, and a query a market
-cannot answer exactly is refused rather than answered wrong. It runs on a
-cache-first relay at the edge, so a page of live data costs almost nothing to serve.
-The same data is available as an API at [apiforcar.com](https://www.apiforcar.com).
-
-### What I can build for you
-
-- **A data product from a market with no API.** Ingestion, normalisation,
-  de-duplication, an API with keys and plans, and documentation. The full stack,
-  delivered and running.
-- **Infrastructure that stops costing per request.** Edge caches with honest
-  keys, egress moved off your servers, round trips deleted, and proof that it
-  still holds under real traffic.
-- **Integrations that survive the upstream.** Pacing, circuit breaking, and
-  block detection for services that never announce a block with a status code.
-- **Data nobody normalised, made queryable.** Names in three languages, typos
-  in the index itself, units that differ by a factor of ten thousand.
-- **AI-agent development that does not leak.** Keeping keys out of commits,
-  bundles and the output of coding agents.
-
-### Open source
-
-Each of these exists because something broke in production first, and its README
-says what broke.
+## Live right now
 
 | | |
 |---|---|
-| **[leak-guard](https://github.com/ShendLlapashtica/leak-guard)** | A Claude Code plugin that stops your coding agent writing an API key into a file git would commit, and allows it into `.env`, because that is where it belongs. 44 tests, zero dependencies, fails open. |
-| **[bundle-leak-check](https://github.com/ShendLlapashtica/bundle-leak-check)** | Fails the build when your JavaScript bundle ships what it must not: a key, an internal hostname, or a global you believed was tree-shaken away. 17 tests, zero dependencies. |
-| **[polite-fetch](https://github.com/ShendLlapashtica/polite-fetch)** | Stops your visitors getting IP-banned by a third-party API. Request pacing, a circuit breaker, and block detection that works when the upstream redirects instead of returning 403. 12 tests, zero dependencies. |
-| **[cbs-zero-cost-inventory-widget](https://github.com/ShendLlapashtica/cbs-zero-cost-inventory-widget)** | How a live inventory widget serves a catalogue of six figures with no server, no database and no per-view cost, and the four problems you hit on the way. |
+| **[Encar API](https://encar-api.com)** | The Korean used-car market as a paid REST API. The source has no public API, names cars in Korean, prices them in units of 10,000 KRW and lists nearly three in ten cars twice. Dealers and importers across Europe license the clean version instead of building the pipeline. [Docs](https://encar-api.com/docs) |
+| **[auto-vg.com](https://auto-vg.com)** | One search across 20 national used-car markets, from Canada and Switzerland to Poland, Morocco and China. Every source is verified live before it ships, and a query a market cannot answer exactly is refused rather than answered wrong. |
+| **[apiforcar.com](https://www.apiforcar.com)** | The same 20 markets as an API, documented in 12 languages, with [TypeScript and Python clients](https://github.com/ShendLlapashtica/apiforcar-client). |
 
-### How I work
+## Stack
 
-I would rather publish the bug than the claim. A per-minute rate limit that let
-all thirty requests leave in three milliseconds. A block detector that ignored
-`404` and so classified every block as "nothing to see here". A cache header
-that read `s-maxage=NaN`, which every CDN silently ignores. A guard that threw on
-every call, failed open exactly as designed, and so allowed everything. Each was
-found by a test, not by reading the code. If a project says it has 44 tests,
-the README says what the 44 cover.
+**Languages**<br>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-b8a100?style=flat-square&logo=javascript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-475569?style=flat-square)
+
+**Backend and APIs**<br>
+![Node.js](https://img.shields.io/badge/Node.js-3c873a?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-111827?style=flat-square&logo=express&logoColor=white)
+![Hono](https://img.shields.io/badge/Hono-e36002?style=flat-square&logo=hono&logoColor=white)
+![REST API](https://img.shields.io/badge/REST%20API-475569?style=flat-square)
+![OpenAPI 3.1](https://img.shields.io/badge/OpenAPI%203.1-6ba539?style=flat-square&logo=openapiinitiative&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3068b7?style=flat-square&logo=zod&logoColor=white)
+![API keys, plans and rate limiting](https://img.shields.io/badge/API%20keys%2C%20plans%2C%20rate%20limiting-475569?style=flat-square)
+
+**Data**<br>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169e1?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-2f9e6e?style=flat-square&logo=supabase&logoColor=white)
+![Row Level Security](https://img.shields.io/badge/Row%20Level%20Security-475569?style=flat-square)
+![SQL migrations](https://img.shields.io/badge/SQL%20migrations-475569?style=flat-square)
+![Redis](https://img.shields.io/badge/Redis-d82c20?style=flat-square&logo=redis&logoColor=white)
+![Cloudflare D1](https://img.shields.io/badge/Cloudflare%20D1%20%28SQLite%29-f38020?style=flat-square&logo=sqlite&logoColor=white)
+![ETL and normalisation](https://img.shields.io/badge/ETL%20%26%20normalisation-475569?style=flat-square)
+
+**Cloud and edge**<br>
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-f38020?style=flat-square&logo=cloudflareworkers&logoColor=white)
+![Cloudflare R2](https://img.shields.io/badge/Cloudflare%20R2-f38020?style=flat-square&logo=cloudflare&logoColor=white)
+![CDN caching](https://img.shields.io/badge/CDN%20%26%20edge%20caching-475569?style=flat-square)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ed?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088ff?style=flat-square&logo=githubactions&logoColor=white)
+
+**Frontend and mobile**<br>
+![React](https://img.shields.io/badge/React-087ea4?style=flat-square&logo=react&logoColor=white)
+![TanStack Start, Router and Query](https://img.shields.io/badge/TanStack%20Start%20%C2%B7%20Router%20%C2%B7%20Query-e8590c?style=flat-square&logo=reactquery&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646cff?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0e7490?style=flat-square&logo=tailwindcss&logoColor=white)
+![Capacitor for Android](https://img.shields.io/badge/Capacitor%20%28Android%29-119eff?style=flat-square&logo=capacitor&logoColor=white)
+![Chrome extensions](https://img.shields.io/badge/Chrome%20extensions-475569?style=flat-square)
+
+**Testing and AI tooling**<br>
+![Vitest](https://img.shields.io/badge/Vitest-5d8a17?style=flat-square&logo=vitest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2ead33?style=flat-square)
+![Testing Library](https://img.shields.io/badge/Testing%20Library-e33332?style=flat-square&logo=testinglibrary&logoColor=white)
+![MCP servers](https://img.shields.io/badge/MCP%20servers-111827?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![Claude API](https://img.shields.io/badge/Claude%20API-c15f3c?style=flat-square&logo=anthropic&logoColor=white)
+![Claude Code plugins](https://img.shields.io/badge/Claude%20Code%20plugins-c15f3c?style=flat-square)
+
+## Open source, each one born from a production bug
+
+| | |
+|---|---|
+| **[leak-guard](https://github.com/ShendLlapashtica/leak-guard)** | Stops a coding agent writing an API key into a file git would commit. Still lets it into `.env`, where it belongs. 44 tests, zero dependencies. |
+| **[bundle-leak-check](https://github.com/ShendLlapashtica/bundle-leak-check)** | Fails the build when your bundle ships a key, an internal hostname, or a global you believed was tree-shaken away. 17 tests, zero dependencies. |
+| **[polite-fetch](https://github.com/ShendLlapashtica/polite-fetch)** | Stops your visitors getting IP-banned by a third-party API, including when the block arrives as a redirect instead of a 403. 12 tests, zero dependencies. |
+| **[zero-cost inventory widget](https://github.com/ShendLlapashtica/cbs-zero-cost-inventory-widget)** | A live six-figure catalogue served with no server, no database and no per-view cost. |
+
+## I publish the bug, not the claim
+
+- A per-minute rate limit that let all thirty requests leave in three milliseconds.
+- A block detector that ignored `404`, so every block read as "nothing to see here".
+- A cache header that said `s-maxage=NaN`, which every CDN silently ignores.
+- A guard that threw on every call, failed open exactly as designed, and so allowed everything.
+
+Each was found by a test, not by reading the code. Every README here says what broke.
 
 ---
 
-**Hire me or work with me:** backend, data-engineering and platform roles, or
-integration and data-product projects. Write to
-**[info@shend.dev](mailto:info@shend.dev)** with the role or what you need built.
+<p align="center">
+  <b>Have a market, a bill or an integration that needs fixing?</b><br>
+  Tell me the role or what you need built: <a href="mailto:info@shend.dev"><b>info@shend.dev</b></a>
+</p>

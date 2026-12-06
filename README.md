@@ -37,7 +37,7 @@ Available for backend, data and platform work, full-time or contract.
 
 ## How I get the data
 
-OSINT and API reverse engineering, done so the source never notices and the answer is provably right.
+OSINT and API reverse engineering, done without burdening the source, with answers that are provably right.
 
 <table>
   <tr><td width="22%"><b>Find it</b></td><td>Read the terms and robots first, and use the official API when one exists. Otherwise: the site&#39;s own JSON API found in its network traffic, CSP <code>connect-src</code> recon, embedded page state, validation errors that reveal the schema, vocabulary and facet endpoints, per-id lookups instead of page scraping, probing the page-size cap.</td></tr>

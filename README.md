@@ -13,7 +13,7 @@ and run all of them.
 
 **[info@shend.dev](mailto:info@shend.dev)** &nbsp;·&nbsp; [shend.dev](https://shend.dev) &nbsp;·&nbsp; [encar-api.com](https://encar-api.com) &nbsp;·&nbsp; [auto-vg.com](https://auto-vg.com) &nbsp;·&nbsp; [apiforcar.com](https://www.apiforcar.com)
 
-Available for backend, data and platform work, full-time or contract.
+Available for backend, data and platform work, full-time or contract. Websites, apps and business software for companies go through my studio, [Shega](https://shega.dev).
 
 ## In production
 
